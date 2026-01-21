@@ -1,0 +1,68 @@
+/* Base styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f7fa; /* Light gray background */
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Page heading */
+h1 {
+    text-align: center;
+    color: #2c3e50; /* Dark blue-gray */
+    margin-bottom: 30px;
+}
+
+/* Table styles */
+table {
+    width: 90%;
+    margin: 0 auto;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* Table header */
+th {
+    background-color: #3498db; /* Bright blue */
+    color: white;
+    text-align: left;
+    padding: 12px 15px;
+    font-weight: 600;
+}
+
+/* Table rows */
+td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+/* Zebra striping for rows */
+tr:nth-child(even) {
+    background-color: #f2f6fc; /* Slightly blue tint for alternate rows */
+}
+
+/* Hover effect */
+tr:hover {
+    background-color: #d0e4f7;
+    transition: background-color 0.3s ease;
+}
+
+/* Optional: Add currency alignment */
+td:nth-child(3) {
+    text-align: right; /* Match earnings on the right */
+    font-weight: 500;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    table, th, td {
+        font-size: 14px;
+    }
+    table {
+        width: 100%;
+    }
+}
