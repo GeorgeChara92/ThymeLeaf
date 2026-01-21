@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="style.css">
+    <title>Players</title>
+</head>
+<body>
+
+<h1>Players Page</h1>
+
+<table border="1">
+    <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Match Earnings</th>
+        <th>Highest Break</th>
+        <th>Current Ranking </th>
+    </tr>
+
+    <tr th:each="player : ${players}">
+        <td th:text="${player.id}"></td>
+        <td th:text="${player.fname + ' ' + player.sname}"></td>
+        <td th:text="${#numbers.formatCurrency(player.matchEarnings)}"></td>
+        <td th:text="${player.highestBreak}"></td>
+        <td th:text="${player.currentRanking}"></td>
+    </tr>
+</table>
+
+</body>
+</html>

@@ -1,0 +1,72 @@
+[
+    {
+        "fname": "Judd",
+        "sname": "Trump",
+        "highestBreak": 147,
+        "matchEarnings": 1772550,
+        "currentRanking": 1
+    },
+    {
+        "fname": "Kyren",
+        "sname": "Wilson",
+        "highestBreak": 147,
+        "matchEarnings": 1366500,
+        "currentRanking": 2
+    },
+    {
+        "fname": "Neil",
+        "sname": "Robertson",
+        "highestBreak": 147,
+        "matchEarnings": 1120850,
+        "currentRanking": 3
+    },
+    {
+        "fname": "Mark",
+        "sname": "Williams",
+        "highestBreak": 147,
+        "matchEarnings": 980000,
+        "currentRanking": 4
+    },
+    {
+        "fname": "John",
+        "sname": "Higgins",
+        "highestBreak": 147,
+        "matchEarnings": 836850,
+        "currentRanking": 5
+    },
+    {,
+        "fname": "Mark",
+        "sname": "Selby",
+        "highestBreak": 147,
+        "matchEarnings": 823450,
+        "currentRanking": 6
+    },
+    {
+        "fname": "Shuan",
+        "sname": "Murphy",
+        "highestBreak": 147,
+        "matchEarnings": 689300,
+        "currentRanking": 7
+    },
+    {
+        "fname": "Ronnie",
+        "sname": "O'Sullivan",
+        "highestBreak": 147,
+        "matchEarnings": 664850,
+        "currentRanking": 8
+    },
+    {
+        "fname": "Zhao",
+        "sname": "Xintong",
+        "highestBreak": 147,
+        "matchEarnings": 618150,
+        "currentRanking": 9
+    },
+    {
+        "fname": "Mark",
+        "sname": "Allen",
+        "highestBreak": 147,
+        "matchEarnings": 617750,
+        "currentRanking": 10
+    }
+]
